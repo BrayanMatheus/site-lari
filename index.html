@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2a0f1f">
+  <title>Para você</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="app">
+
+    <!-- ================= SEÇÃO 1: INÍCIO ================= -->
+    <header class="secao inicio" id="inicio">
+      <svg class="inicio__coracao" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+      </svg>
+
+      <h1>
+        Para o meu amor,
+        <span class="inicio__nome">Larissa Vitória ❤</span>
+      </h1>
+
+      <p class="inicio__texto">
+        Minha princesa, antes de qualquer coisa eu quero te de sejar um incrível e feliz aniversário ❤
+      </p>
+      <p class="inicio__texto">
+        Espero que você possa estar sendo muito feliz nesse seu dia, espero que goste desse meu humilde presente, te amo meu amor ❤
+      </p>
+
+      <p class="inicio__assinatura">com amor, Brayan Matheus</p>
+
+    </header>
+
+    <main>
+      <!-- ================= CONTADOR: TUDO COMEÇOU EM... ================= -->
+      <section class="secao contador" id="contador" aria-labelledby="contador-titulo">
+
+        <!-- Corações pequenos subindo devagar ao fundo (só enfeite) -->
+        <div class="contador__flutuantes" aria-hidden="true">
+          <span style="left:8%;  font-size:12px; animation-delay:0s;">&#9829;</span>
+          <span style="left:27%; font-size:16px; animation-delay:3.2s;">&#9829;</span>
+          <span style="left:51%; font-size:11px; animation-delay:6.1s;">&#9829;</span>
+          <span style="left:73%; font-size:15px; animation-delay:1.7s;">&#9829;</span>
+          <span style="left:91%; font-size:12px; animation-delay:4.8s;">&#9829;</span>
+        </div>
+
+        <span class="contador__coracao" aria-hidden="true">&#9829;</span>
+        <h2 id="contador-titulo">Tudo começou em...</h2>
+        <p class="contador__data" id="contador-data"></p>
+
+        <div class="contador__grade" role="timer" aria-label="Tempo desde a nossa primeira mensagem">
+          <div class="contador__bloco">
+            <span class="contador__numero" id="contador-dias">0</span>
+            <span class="contador__rotulo">dias</span>
+          </div>
+          <div class="contador__bloco">
+            <span class="contador__numero" id="contador-horas">00</span>
+            <span class="contador__rotulo">horas</span>
+          </div>
+          <div class="contador__bloco">
+            <span class="contador__numero" id="contador-minutos">00</span>
+            <span class="contador__rotulo">minutos</span>
+          </div>
+          <div class="contador__bloco contador__bloco--segundos">
+            <span class="contador__numero" id="contador-segundos">00</span>
+            <span class="contador__rotulo">segundos</span>
+          </div>
+        </div>
+
+        <p class="contador__frase">Sou tão grato por ter você por tanto tempo assim meu amor, que venha cada vez mais dias para nós 🙏❤️</p>
+      </section>
+
+      <!-- ================= SEÇÃO 2: COISAS QUE EU AMO EM VOCÊ ================= -->
+      <section class="secao amo" id="amo" aria-labelledby="amo-titulo">
+        <div class="amo__cabecalho">
+          <h2 id="amo-titulo">Coisas que eu amo em você</h2>
+          <p class="amo__dica">Toque em cada carta para descobrir.</p>
+        </div>
+
+        <ul class="cards">
+          <!--
+            Para trocar as fotos: coloque os arquivos na pasta "img" (ao lado deste index.html)
+            e ajuste o nome em src="" de cada carta. Para mudar o título, edite o <figcaption>.
+          -->
+
+          <li class="card">
+            <button class="card__botao" type="button" aria-pressed="false" aria-label="Carta: toque para virar">
+              <span class="face face--frente">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <span>Toque aqui</span>
+              </span>
+              <figure class="face face--verso" style="margin:0">
+                <img src="./img/olhos lari.jpg" alt="Foto dos seus olhos" loading="lazy">
+                <figcaption>Seus olhos</figcaption>
+              </figure>
+            </button>
+          </li>
+
+          <li class="card">
+            <button class="card__botao" type="button" aria-pressed="false" aria-label="Carta: toque para virar">
+              <span class="face face--frente">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <span>Toque aqui</span>
+              </span>
+              <figure class="face face--verso" style="margin:0">
+                <img src="./img/cabelo lari.jpg" alt="Foto do seu cabelo" loading="lazy">
+                <figcaption>Seu cabelo</figcaption>
+              </figure>
+            </button>
+          </li>
+
+          <li class="card">
+            <button class="card__botao" type="button" aria-pressed="false" aria-label="Carta: toque para virar">
+              <span class="face face--frente">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <span>Toque aqui</span>
+              </span>
+              <figure class="face face--verso" style="margin:0">
+                <img src="./img/sorriso lari.jpg" alt="Foto do seu sorriso" loading="lazy">
+                <figcaption>Seu sorriso</figcaption>
+              </figure>
+            </button>
+          </li>
+
+          <li class="card">
+            <button class="card__botao" type="button" aria-pressed="false" aria-label="Carta: toque para virar">
+              <span class="face face--frente">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <span>Toque aqui</span>
+              </span>
+              <figure class="face face--verso" style="margin:0">
+                <img src="./img/mao lari.jpg" alt="Foto das suas mãos" loading="lazy">
+                <figcaption>Suas mãos</figcaption>
+              </figure>
+            </button>
+          </li>
+
+          <li class="card">
+            <button class="card__botao" type="button" aria-pressed="false" aria-label="Carta: toque para virar">
+              <span class="face face--frente">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <span>Toque aqui</span>
+              </span>
+              <figure class="face face--verso" style="margin:0">
+                <img src="./img/boca lari.jpg" alt="Foto da sua risada" loading="lazy">
+                <figcaption>Sua boca</figcaption>
+              </figure>
+            </button>
+          </li>
+
+          <li class="card">
+            <button class="card__botao" type="button" aria-pressed="false" aria-label="Carta: toque para virar">
+              <span class="face face--frente">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <span>Toque aqui</span>
+              </span>
+              <figure class="face face--verso" style="margin:0">
+                <img src="./img/estilo lari.jpg" alt="Foto do seu abraço" loading="lazy">
+                <figcaption>Seu estilo</figcaption>
+              </figure>
+            </button>
+          </li>
+
+          <li class="card">
+            <button class="card__botao" type="button" aria-pressed="false" aria-label="Carta: toque para virar">
+              <span class="face face--frente">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <span>Toque aqui</span>
+              </span>
+              <figure class="face face--verso" style="margin:0">
+                <img src="./img/jeito lari.jpg" alt="Foto do seu jeito" loading="lazy">
+                <figcaption>Seu jeitinho</figcaption>
+              </figure>
+            </button>
+          </li>
+
+          <li class="card">
+            <button class="card__botao" type="button" aria-pressed="false" aria-label="Carta: toque para virar">
+              <span class="face face--frente">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <span>Toque aqui</span>
+              </span>
+              <figure class="face face--verso" style="margin:0">
+                <img src="./img/alegria lari.jpg" alt="Foto que lembra a sua voz" loading="lazy">
+                <figcaption>Sua alegria</figcaption>
+              </figure>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ================= SEÇÃO 3: SURPRESA ================= -->
+      <section class="secao surpresa" id="surpresa" aria-labelledby="surpresa-titulo">
+        <h2 id="surpresa-titulo">Coisas para você se lembrar...</h2>
+        <button class="surpresa__botao" id="botao-surpresa" type="button">Surpresa</button>
+        <p class="surpresa__mensagem" id="mensagem-surpresa" aria-live="polite"></p>
+      </section>
+
+      <!-- ================= SEÇÃO 4: QUEBRA-CABEÇA ================= -->
+      <section class="secao quebra" id="quebra-cabeca" aria-labelledby="quebra-titulo">
+        <h2 id="quebra-titulo">Um desafio para você ❤️</h2>
+        <p class="quebra__dica">
+          Complete o quebra-cabeca para descobrir um "segredo" 😝
+        </p>
+
+        <div class="quebra__palco">
+          <div class="tabuleiro">
+            <div class="tabuleiro__grade" id="quebra-grade"></div>
+          </div>
+          <div class="quebra__coracoes" id="quebra-coracoes" aria-hidden="true"></div>
+        </div>
+
+        <!-- Mensagem que aparece quando o quebra-cabeça é concluído. Edite o texto à vontade. -->
+        <p class="quebra__final" id="quebra-final" aria-live="polite" hidden>
+          Assim como essas peças se encaixam, e mostram uma imagem incrível, sou feliz por ter você fazendo parte da minha vida, e construindo peça por peça a nossa história ❤
+        </p>
+
+        <button class="quebra__botao" id="quebra-embaralhar" type="button">Embaralhar de novo</button>
+      </section>
+
+      <!-- ================= SEÇÃO 5: UM CAMINHO ATÉ VOCÊ ================= -->
+      <section class="secao caminho" id="caminho" aria-labelledby="caminho-titulo">
+        <h2 id="caminho-titulo">Um caminho até o seu futuro (eu 😝) ❤️</h2>
+        <p class="caminho__dica">
+          Arraste o coração pelo labirinto até chegar na saída.<br>Pelo caminho há três corações escondidos que contém segredos...
+        </p>
+        <p class="caminho__contador" id="caminho-contador" aria-live="polite">Corações encontrados: 0 de 3</p>
+
+        <div class="caminho__palco">
+          <div class="caminho__moldura">
+            <div class="caminho__campo" id="caminho-campo">
+
+              <!-- As paredes do labirinto, os corações e os brilhos são desenhados pelo JavaScript -->
+              <svg class="caminho__svg" viewBox="0 0 320 592" aria-hidden="true">
+                <defs>
+                  <symbol id="coracao" viewBox="0 0 24 24">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                  </symbol>
+                </defs>
+
+                <g id="caminho-estrelas"></g>
+                <path class="trilha-parede" id="caminho-paredes"/>
+
+                <circle class="partida" id="caminho-partida" r="9"/>
+                <!-- Coração grande: marca a saída do labirinto -->
+                <g class="destino" id="caminho-destino">
+                  <circle class="destino__halo" r="46"/>
+                  <circle class="destino__onda" r="40"/>
+                  <use href="#coracao" x="-36" y="-36" width="72" height="72"/>
+                </g>
+
+                <g id="caminho-itens"></g>
+                <g id="caminho-brilhos"></g>
+              </svg>
+
+              <div class="caminho__jogador dica" id="caminho-jogador" tabindex="0" role="button"
+                   aria-label="Coração: arraste pelo labirinto (ou use as setas do teclado)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+              </div>
+
+              <div class="caminho__aviso" id="caminho-aviso" aria-live="polite"></div>
+
+              <!-- Mensagem especial: aparece por cima do labirinto ao chegar ao destino. Edite o texto à vontade. -->
+              <div class="caminho__final" id="caminho-final" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+                <p>Você chegou até o meu coração, parábens, pode morar aqui para todo o sempre, ele é seu ❤.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Corações que sobem na conclusão (mesmo estilo usado no quebra-cabeça) -->
+          <div class="quebra__coracoes" id="caminho-coracoes" aria-hidden="true"></div>
+        </div>
+
+        <button class="quebra__botao" id="caminho-recomecar" type="button">Recomeçar</button>
+      </section>
+
+      <!-- ================= SEÇÃO 6: RASPADINHA ================= -->
+      <section class="secao raspadinha" id="raspadinha" aria-labelledby="raspadinha-titulo">
+        <h2 id="raspadinha-titulo">Uma surpresa para você ❤️</h2>
+        <p class="raspadinha__dica" id="rasp-dica">Raspe aqui para descobrir a surpresa </p>
+
+        <div class="raspadinha__palco">
+          <div class="cartao">
+
+            <!-- Lacinho do cartão-presente -->
+            <div class="cartao__laco" aria-hidden="true">
+              <svg viewBox="0 0 80 52">
+                <path d="M40 28 C28 6 5 4 7 22 C9 38 30 36 40 28 Z" fill="#d4566f"/>
+                <path d="M40 28 C52 6 75 4 73 22 C71 38 50 36 40 28 Z" fill="#d4566f"/>
+                <path d="M40 28 C30 14 16 12 15 21 C14 29 28 31 40 28 Z" fill="#e8708a" opacity=".75"/>
+                <path d="M40 28 C50 14 64 12 65 21 C66 29 52 31 40 28 Z" fill="#e8708a" opacity=".75"/>
+                <path d="M36 33 L27 50 L38 45 Z M44 33 L53 50 L42 45 Z" fill="#b93d58"/>
+                <circle cx="40" cy="28" r="7" fill="#b93d58"/>
+                <circle cx="38" cy="26" r="2" fill="#f6b3c2" opacity=".8"/>
+              </svg>
+            </div>
+
+            <!-- Pequenos corações e brilhos de enfeite -->
+            <span class="rasp-enfeite rasp-enfeite--brilho" style="top:16px; left:20px; font-size:14px;" aria-hidden="true">&#10022;</span>
+            <span class="rasp-enfeite rasp-enfeite--coracao" style="top:18px; right:22px; font-size:13px;" aria-hidden="true">&#9829;</span>
+            <span class="rasp-enfeite rasp-enfeite--coracao" style="bottom:15px; left:22px; font-size:13px; animation-delay:.8s;" aria-hidden="true">&#9829;</span>
+            <span class="rasp-enfeite rasp-enfeite--brilho" style="bottom:14px; right:20px; font-size:15px; animation-delay:1.4s;" aria-hidden="true">&#10022;</span>
+
+            <div class="cartao__cabecalho">Raspadinha do BraMatt</div>
+
+            <div class="cartao__janela" id="rasp-janela">
+              <!-- A mensagem fica escondida debaixo da camada de raspar; o texto é sorteado pelo JavaScript -->
+              <p class="cartao__mensagem" id="rasp-mensagem"></p>
+
+              <canvas class="cartao__camada" id="rasp-canvas" tabindex="0" role="button"
+                      aria-label="Raspadinha: raspe com o dedo ou o mouse. Pressione Enter para revelar de uma vez."></canvas>
+              <div class="cartao__faiscas" id="rasp-faiscas" aria-hidden="true"></div>
+            </div>
+
+            <div class="cartao__rodape" aria-hidden="true">&#9829; &#9829; &#9829;</div>
+          </div>
+
+          <!-- Corações que sobem na revelação (mesmo estilo usado no quebra-cabeça) -->
+          <div class="quebra__coracoes" id="rasp-coracoes" aria-hidden="true"></div>
+        </div>
+
+        <button class="quebra__botao raspadinha__botao" id="rasp-outra" type="button">Raspar outra surpresa</button>
+      </section>
+
+      <!-- ================= PAINEL DE LOGIN: PORTA SECRETA ================= -->
+      <section class="secao login" id="login" aria-labelledby="login-titulo">
+        <h2 id="login-titulo">Uma porta secreta ❤️</h2>
+        <p class="login__subtitulo">Só quem sabe o segredo consegue entrar.</p>
+
+        <div class="login__palco">
+          <div class="login__cartao" id="login-cartao">
+
+            <svg class="login__cadeado" viewBox="0 0 48 56" aria-hidden="true">
+              <path class="login__arco" d="M14 25 V17 a10 10 0 0 1 20 0 V25"/>
+              <rect x="8" y="24" width="32" height="27" rx="7" fill="#d4566f"/>
+              <rect x="8" y="24" width="32" height="27" rx="7" fill="none" stroke="#f6d9dc" stroke-opacity=".35"/>
+              <!-- buraquinho da fechadura em forma de coração -->
+              <path fill="#fff3f5" transform="translate(16.5 30.5) scale(.6)"
+                    d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+
+            <p class="login__selo">Acesso secreto</p>
+
+            <form id="login-form" novalidate>
+              <div class="login__campo">
+                <label class="login__rotulo" for="login-usuario">Usuário</label>
+                <div class="login__entrada">
+                  <input class="login__input" id="login-usuario" name="usuario" type="text"
+                         placeholder="Digite o usuário" autocomplete="off" autocapitalize="none"
+                         autocorrect="off" spellcheck="false">
+                </div>
+              </div>
+
+              <div class="login__campo">
+                <label class="login__rotulo" for="login-senha">Senha</label>
+                <div class="login__entrada">
+                  <input class="login__input login__input--senha" id="login-senha" name="senha" type="password"
+                         placeholder="Digite a senha" autocomplete="off" autocapitalize="none"
+                         autocorrect="off" spellcheck="false">
+                  <button class="login__mostrar" id="login-mostrar" type="button" aria-pressed="false"
+                          aria-label="Mostrar ou ocultar a senha">Mostrar</button>
+                </div>
+              </div>
+
+              <p class="login__mensagem" id="login-mensagem" aria-live="polite"></p>
+
+              <button class="login__botao" id="login-entrar" type="submit">Entrar</button>
+            </form>
+          </div>
+
+          <!-- Corações que sobem quando a porta abre (mesmo estilo usado no quebra-cabeça) -->
+          <div class="quebra__coracoes" id="login-coracoes" aria-hidden="true"></div>
+        </div>
+
+        <!-- Dica opcional: edite o texto ou apague esta linha -->
+        <p class="login__dica">Dica: As credencias de login é o primeiro nome da menina mais linda do mundo, seguido de dois números especiais cujo números estão em duas camisetas especificas do palmeiras...</p>
+      </section>
+
+      <!-- ================= PRÓXIMAS SEÇÕES =================
+           Adicione aqui as próximas etapas do site, cada uma dentro de:
+           <section class="secao" id="nome-da-secao"> ... </section>
+      -->
+    </main>
+
+    <footer class="rodape">
+      Feito com amor, Brayan Matheus
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
