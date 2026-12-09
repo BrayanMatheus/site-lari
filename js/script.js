@@ -26,7 +26,7 @@ document.querySelectorAll('.card').forEach(function (card) {
 // (cada texto entre aspas, separado por vírgula).
 var mensagensSurpresa = [
   "Você é especial ❤",
-  "Eu te amo meu amor ❤",
+  "Eu te amo, meu amor ❤",
   "Eu te amo infinitamente ❤",
   "Você é linda ❤",
   "Teu jeito me traz paz ❤",
@@ -40,7 +40,7 @@ var mensagensSurpresa = [
   "Amo sua voz ❤",
   "Amo você ❤",
   "Amo sua risada ❤",
-  "Amo você por completa ❤",
+  "Amo você por completo ❤",
   "Você é perfeita ❤"
 ];
 
@@ -296,7 +296,7 @@ var IMAGEM_RESERVA = "data:image/svg+xml;utf8," + encodeURIComponent(
 var MENSAGENS_CAMINHO = [
   "Você tem me mostrado o caminho que eu quero seguir ❤",
   "Você ilumina a minha vida ❤",
-  "Amar você, me transformou em uma pessoa 1000x melhor ❤"
+  "Amar você me transformou em uma pessoa 1000x melhor ❤"
 ];
 
 // Em que ponto do caminho certo cada coração aparece: 0 = começo, 1 = fim
